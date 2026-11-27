@@ -1349,7 +1349,7 @@ em {
 .education-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
-  align-items: start;
+  align-items: stretch;
   gap: 16px;
 }
 .education-card,
