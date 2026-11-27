@@ -1394,6 +1394,24 @@ em {
   width: 60px;
 }
 .education-card { padding: 20px; }
+.education-card::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 20px;
+  bottom: 16px;
+  width: 224px;
+  height: 96px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 149px 40px, var(--olive) 0 8px, transparent 9px),
+    radial-gradient(circle at 125px 64px, var(--orange) 0 17px, transparent 18px),
+    radial-gradient(circle at 181px 61px, var(--link) 0 4px, transparent 5px),
+    radial-gradient(circle at 190px 32px, var(--lemon) 0 7px, transparent 8px),
+    radial-gradient(circle at 20px 26px, var(--orange) 0 5px, transparent 6px),
+    radial-gradient(circle at 68px 51px, transparent 0 30px, #BE9E67 31px 32px, transparent 33px),
+    radial-gradient(circle at 68px 51px, var(--butter) 0 24px, transparent 25px);
+}
+.education-panel.education-card { padding-bottom: 126px; }
 .education-card .education-facts { margin-block: 14px; }
 .education-card .education-facts dd { font-size: 28px; }
 .education-section .teaching-panel { padding: 18px; }
